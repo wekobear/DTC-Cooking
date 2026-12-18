@@ -10,7 +10,23 @@
 
 | 阶段 | 流程 | 适合什么时候用 | 可以拿到什么 |
 | --- | --- | --- | --- |
+| 市场调研与复盘 | [竞品商品页监控流程](https://github.com/wekobear/pdp-monitor) | 想知道竞品改了价格、优惠、功能还是购买交互 | 手机与桌面端的前后截图、价格历史和逐轮变化记录 |
 | 建站与复盘 | [独立站页面优化流程](https://github.com/wekobear/DTC-Page-Optimization) | 想知道顾客在哪一步难以选购或下单，要决定先改什么 | 有证据的优先级、页面改法和验收步骤 |
+
+### 竞品商品页监控流程
+
+先固定商品规格，分别在手机和桌面端记录默认状态与操作后的页面。首轮建立基线，后续只比较相同规格、视口和展示状态下的有效记录。
+
+例如，切换到升级套餐后价格变高，只能说明套餐有差价。要判断单机是否涨价，需要对照前后两轮选中同一款单机时的标价。
+
+| 现在要解决的问题 | 直接打开 |
+| --- | --- |
+| 这一轮哪些价格、优惠或购买操作变了？ | [查看监控看板](https://wekobear.github.io/pdp-monitor/) |
+| 从采集到归档怎么走，哪些截图能作为变化证据？ | [流程图](https://github.com/wekobear/pdp-monitor/blob/main/manual/workflow.png) · [操作手册](https://github.com/wekobear/pdp-monitor/blob/main/manual/SOP.md) |
+| 怎样配置定期监控，或临时加采一轮？ | [执行指令](https://github.com/wekobear/pdp-monitor/blob/main/AI_START.md) |
+| 如何核对 Amazon 和 Walmart 的同款报价？ | [手动截图与读图说明](https://github.com/wekobear/pdp-monitor/blob/main/manual/visitor-check.md) |
+
+官网记录公开标价，结账实付价需另行核实。Amazon 和 Walmart 只采用当轮手动提供的截图，缺图不填报价，缺少可比记录不判断涨跌。
 
 ### 独立站页面优化流程
 
